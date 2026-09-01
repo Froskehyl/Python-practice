@@ -160,5 +160,6 @@
 #else:
     #print("The word is not palindrome")
 
+print("Hey")
 
 
